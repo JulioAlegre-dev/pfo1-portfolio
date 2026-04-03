@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio Profesional - Julio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#sobre-mi">Sobre Mí</a></li>
+                <li><a href="#tarjetas">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="perfil">
+        <img src="img/avatar.png" alt="Avatar de Julio" class="avatar">
+    </div>
+
+    <!--1. Estructura semantica: Uso de header y main-->
+
+    <main>
+        <section id="sobre-mi">
+            <h1>Hola, soy Julio</h1>
+            <p>Estudiante de Desarrollo de Sistemas Web - Instituto de Formación Técnica Superior Nº 29.</p>
+            </section>
+
+        <!--2. Layout: Implementacion de CSS Grid para proyectos-->
+
+        <section id="tarjetas">
+            <h2>Mis Proyectos</h2>
+            <div class="grid-container">
+                <article class="card">Proyecto 1</article>
+                <article class="card">Proyecto 2</article>
+                <article class="card">Proyecto 3</article>
+            </div>
+            </section>
+
+            <section id="habilidades">
+            <h2>Habilidades Técnicas</h2>
+            <ul>
+                <li>HTML5 & CSS3</li>
+                <li>Gestión de Proyectos</li>
+                <li>Microsoft Excel (Macros)</li>
+            </ul>
+        </section>
+
+        <section id="peliculas">
+            <h2>Mis Películas Favoritas</h2>
+
+            <!--3. Tablas: Estructura personalizada para películas-->
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Título</th>
+                        <th>Género</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Inception</td><td>Ciencia Ficción</td></tr>
+                    <tr><td>The Matrix</td><td>Acción</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+
+            <!--4. Validacion: Uso de atributo required en el formulario-->
+
+            <form>
+                <input type="text" placeholder="Nombre" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Tu mensaje"></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+            </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Julio Alegre | Creado para PFO 1 - Desarrollo de Sistemas Web Front End</p>
+        </footer>
+
+</body>
+</html>
